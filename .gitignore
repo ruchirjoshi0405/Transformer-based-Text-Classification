@@ -1,0 +1,21 @@
+# Virtual Environment
+.venv/
+env/
+venv/
+
+# PyTorch Trained Weights & Large Files
+*.pth
+*.pt
+*.bin
+*.onnx
+
+# Python Caches & Compiled Files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter Notebook Caches
+.ipynb_checkpoints/
+
+# System / OS Files
+.DS_Store
